@@ -19,6 +19,12 @@ Type these in a **local** Claude Code chat:
 
 ![Four steps: export on the old PC, carry the zip over, import on the new PC, quit and reopen Claude](assets/steps.png)
 
+## What it looks like
+
+![Illustration of two chats: the export command listing chats and projects on the old PC, and the import command showing where each folder goes on the new PC](assets/chat.png)
+
+*Illustration with made-up numbers, not a screenshot of the Claude app.*
+
 ## Install
 
 Do this on **both** PCs. In PowerShell:
