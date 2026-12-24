@@ -433,7 +433,8 @@ function DoExport {
         format = 'local-data-mover'; version = 1; id = [guid]::NewGuid().ToString(); created = (Get-Date).ToString('s')
         home = $Home_; files = $Count; bytes = $Bytes; transcriptDirs = $d.Dirs
         projects = @($d.Projects | Where-Object { $_.Status -eq 'ok' } | ForEach-Object { [ordered]@{ id = $_.Id; path = $_.Path; files = $_.Files.Count; bytes = $_.Bytes } })
-        cleanupPeriodDays = (Setting 'cleanupPeriodDays'); setup = $d.Setup; notCopied = $Problems.Count
+        cleanupPeriodDays = [int](Setting 'cleanupPeriodDays');   # 5.1 writes an empty result as {}
+        setup = $d.Setup; notCopied = $Problems.Count
       }
       $w = New-Object IO.StreamWriter ($z.CreateEntry('manifest.json').Open()), (New-Object Text.UTF8Encoding $false)
       $w.Write((ConvertTo-Json $m -Depth 6)); $w.Dispose()

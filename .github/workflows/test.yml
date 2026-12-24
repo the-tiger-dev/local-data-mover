@@ -6,7 +6,7 @@ jobs:
   windows:
     runs-on: windows-latest
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v5
       - name: Windows PowerShell 5.1 (what users have)
         shell: powershell
         run: ./tests/run-tests.ps1
