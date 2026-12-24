@@ -10,3 +10,6 @@ jobs:
       - name: Windows PowerShell 5.1 (what users have)
         shell: powershell
         run: ./tests/run-tests.ps1
+      - name: Real disk, registry and long paths
+        shell: powershell
+        run: ./tests/real-paths.ps1

@@ -85,7 +85,7 @@ Claude then goes through it with you. You type any keys yourself. Connectors add
 
 ## Test
 
-`tests/run-tests.ps1` plays an old PC and several new ones in a temp folder. GitHub runs it on Windows PowerShell 5.1 on every push.
+`tests/run-tests.ps1` plays an old PC and several new ones in a temp folder. `tests/real-paths.ps1` does a round trip on a real disk with very long paths. GitHub runs both on Windows PowerShell 5.1 on every push.
 
 ## License
 
