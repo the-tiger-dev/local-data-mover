@@ -19,17 +19,19 @@ Type these in a **local** Claude Code chat:
 
 ![Four steps: export on the old PC, carry the zip over, import on the new PC, quit and reopen Claude](assets/steps.png)
 
-## Where to type it
+## What it looks like
 
-**Old PC**, in the Claude desktop app:
+In the Claude desktop app, open the Code tab, choose **Local**, and type the command.
 
-![Claude desktop app: open the Code tab, choose Local, type the export command and press Enter](assets/app-export.png)
+**Old PC: export**
 
-**New PC**, same place, the import command:
+![Claude desktop app: the user types the export command, Claude lists 24 chats and three projects, and the export is running](assets/live-export.png)
 
-![Claude desktop app message box with the import command typed in](assets/app-import.png)
+**New PC: import**
 
-*Real app window. The command, folder name and yellow markers were added, and private chat names are hidden.*
+![Claude desktop app: the user types the import command, Claude shows where each project goes, the user says yes, and the import finishes](assets/live-import.png)
+
+*Demo: the chat is recreated for this page. The numbers and folders come from running the tool on sample data.*
 
 ## Install
 
