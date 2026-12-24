@@ -15,7 +15,7 @@ Type these in a **local** Claude Code chat:
 | `use local-data-mover --export-all-local-data` | Old PC: shows what will be packed, then puts one zip on the Desktop |
 | `use local-data-mover --import-all-local-data` | New PC: finds the zip, shows the plan, imports after your yes |
 | `use local-data-mover --setup` | Compares skills, plugins, MCP servers and extensions with the old PC and helps you add what's missing |
-| `use local-data-mover --verify` | After the restart: checks that every imported chat opens |
+| `use local-data-mover --verify` | After the restart: checks that every imported chat has its history and project folder |
 
 ![Four steps: export on the old PC, carry the zip over, import on the new PC, quit and reopen Claude](assets/steps.png)
 
