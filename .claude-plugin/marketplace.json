@@ -1,0 +1,12 @@
+{
+  "name": "local-data-mover",
+  "description": "Move local Claude Code chats and projects between Windows PCs",
+  "owner": { "name": "the-tiger-dev" },
+  "plugins": [
+    {
+      "name": "local-data-mover",
+      "source": "./plugins/local-data-mover",
+      "description": "Export and import local Claude Code chats, sidebar, memory and project folders between Windows PCs"
+    }
+  ]
+}

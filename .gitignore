@@ -1,0 +1,2 @@
+# never commit an export: it holds private chats
+claude-local-data_*.zip*
